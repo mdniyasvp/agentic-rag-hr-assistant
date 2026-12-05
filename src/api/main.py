@@ -8,7 +8,10 @@ from src.agent.graph import build_graph
 # Initialize FastAPI
 app = FastAPI(
     title="Agentic RAG HR Assistant",
-    description="An HR assistant powered by LangGraph, ChromaDB and Ollama.",
+    description=(
+        "An HR assistant powered by LangGraph, "
+        "ChromaDB or Pinecone, and Ollama."
+    ),
     version="1.0.0",
 )
 
