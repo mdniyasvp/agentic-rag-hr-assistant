@@ -1,0 +1,225 @@
+[
+    {
+        "id": "Q01",
+        "category": "annual_leave",
+        "question": "How many annual paid leave days do full-time employees recieve per year?",
+        "answer": "All full-time employees are entitled to 24 days of annual paid leave per calendar year.",
+        "context": "# Company Leave Policy\n\n## 1. Annual Leave\nAll full-time employees are entitled to 24 days of annual paid leave per calendar year.\n\nAnnual leave accrues at 2 days per month.\n\nEmployees must submit annual leave requests at least 5 working days before the intended leave date.\n\nApproval from the employee's reporting manager is mandatory.\n\nUnused annual leave can be carried forward up to a maximum of 10 days into the next calendar year.\n\nUnused annual leave can be carried forward up to a maximum of 10 days into the next calendar year.\n\n## 2. Sick Leave\nEmployees receive 12 days of paid sick leave per calendar year.\n\nFor sick leave lasting more than 2 consecutive working days, employees must provide a medical certificate.\n\nEmployees should notify their reporting manager as soon as possible when taking sick leave.\n\n## 3. Casual Leave\nEmployees receive 6 days of casual leave per calendar year.\n\n## 3. Casual Leave\nEmployees receive 6 days of casual leave per calendar year.\n\nCasual leave cannot be carried forward to the next calendar year.\n\nCasual leave requests should normally be submitted at least 2 working days in advance.\n\n## 4. Maternity Leave\nEligible employees are entitled to 26 weeks of maternity leave, subject to applicable laws and company eligibility requirements.\n\nEmployees should contact the HR department to initiate the maternity leave process.",
+        "sources": [
+            "leave_policy.txt"
+        ],
+        "retries": 0,
+        "elapsed_seconds": 26.643,
+        "answerable": true,
+        "reference_answer": "Full-time employees recieve 24 days of annual paid leave per calender year.",
+        "ground_truth": "24 day sper calender year"
+    },
+    {
+        "id": "Q02",
+        "category": "annual_leave",
+        "question": "How quickly does annual leave accure?",
+        "answer": "Annual leave accrues at a rate of 2 days per month.",
+        "context": "# Company Leave Policy\n\n## 1. Annual Leave\nAll full-time employees are entitled to 24 days of annual paid leave per calendar year.\n\nAnnual leave accrues at 2 days per month.\n\nEmployees must submit annual leave requests at least 5 working days before the intended leave date.\n\nApproval from the employee's reporting manager is mandatory.\n\nUnused annual leave can be carried forward up to a maximum of 10 days into the next calendar year.\n\nUnused annual leave can be carried forward up to a maximum of 10 days into the next calendar year.\n\n## 2. Sick Leave\nEmployees receive 12 days of paid sick leave per calendar year.\n\nFor sick leave lasting more than 2 consecutive working days, employees must provide a medical certificate.\n\nEmployees should notify their reporting manager as soon as possible when taking sick leave.\n\n## 3. Casual Leave\nEmployees receive 6 days of casual leave per calendar year.\n\n## 3. Casual Leave\nEmployees receive 6 days of casual leave per calendar year.\n\nCasual leave cannot be carried forward to the next calendar year.\n\nCasual leave requests should normally be submitted at least 2 working days in advance.\n\n## 4. Maternity Leave\nEligible employees are entitled to 26 weeks of maternity leave, subject to applicable laws and company eligibility requirements.\n\nEmployees should contact the HR department to initiate the maternity leave process.",
+        "sources": [
+            "leave_policy.txt"
+        ],
+        "retries": 0,
+        "elapsed_seconds": 4.185,
+        "answerable": true,
+        "reference_answer": "Annual leave accures at 2 days per month.",
+        "ground_truth": "2 days per month"
+    },
+    {
+        "id": "Q03",
+        "category": "annual_leave",
+        "question": "How many working days in advance must employees request annual leave?",
+        "answer": "Employees must request annual leave at least 5 working days in advance.",
+        "context": "# Company Leave Policy\n\n## 1. Annual Leave\nAll full-time employees are entitled to 24 days of annual paid leave per calendar year.\n\nAnnual leave accrues at 2 days per month.\n\nEmployees must submit annual leave requests at least 5 working days before the intended leave date.\n\nApproval from the employee's reporting manager is mandatory.\n\nUnused annual leave can be carried forward up to a maximum of 10 days into the next calendar year.\n\nUnused annual leave can be carried forward up to a maximum of 10 days into the next calendar year.\n\n## 2. Sick Leave\nEmployees receive 12 days of paid sick leave per calendar year.\n\nFor sick leave lasting more than 2 consecutive working days, employees must provide a medical certificate.\n\nEmployees should notify their reporting manager as soon as possible when taking sick leave.\n\n## 3. Casual Leave\nEmployees receive 6 days of casual leave per calendar year.\n\n## 3. Casual Leave\nEmployees receive 6 days of casual leave per calendar year.\n\nCasual leave cannot be carried forward to the next calendar year.\n\nCasual leave requests should normally be submitted at least 2 working days in advance.\n\n## 4. Maternity Leave\nEligible employees are entitled to 26 weeks of maternity leave, subject to applicable laws and company eligibility requirements.\n\nEmployees should contact the HR department to initiate the maternity leave process.",
+        "sources": [
+            "leave_policy.txt"
+        ],
+        "retries": 0,
+        "elapsed_seconds": 4.02,
+        "answerable": true,
+        "reference_answer": "Employees must submit annual leave requests at least 5 working days before the intented leave date.",
+        "ground_truth": "Atleast five working days in advance"
+    },
+    {
+        "id": "Q04",
+        "category": "annual_leave",
+        "question": "how many unused annual leave days can be carried forward?",
+        "answer": "A maximum of 10 days of unused annual leave can be carried forward into the next calendar year.",
+        "context": "# Company Leave Policy\n\n## 1. Annual Leave\nAll full-time employees are entitled to 24 days of annual paid leave per calendar year.\n\nAnnual leave accrues at 2 days per month.\n\nEmployees must submit annual leave requests at least 5 working days before the intended leave date.\n\nApproval from the employee's reporting manager is mandatory.\n\nUnused annual leave can be carried forward up to a maximum of 10 days into the next calendar year.\n\nUnused annual leave can be carried forward up to a maximum of 10 days into the next calendar year.\n\n## 2. Sick Leave\nEmployees receive 12 days of paid sick leave per calendar year.\n\nFor sick leave lasting more than 2 consecutive working days, employees must provide a medical certificate.\n\nEmployees should notify their reporting manager as soon as possible when taking sick leave.\n\n## 3. Casual Leave\nEmployees receive 6 days of casual leave per calendar year.\n\n## 3. Casual Leave\nEmployees receive 6 days of casual leave per calendar year.\n\nCasual leave cannot be carried forward to the next calendar year.\n\nCasual leave requests should normally be submitted at least 2 working days in advance.\n\n## 4. Maternity Leave\nEligible employees are entitled to 26 weeks of maternity leave, subject to applicable laws and company eligibility requirements.\n\nEmployees should contact the HR department to initiate the maternity leave process.",
+        "sources": [
+            "leave_policy.txt"
+        ],
+        "retries": 0,
+        "elapsed_seconds": 3.209,
+        "answerable": true,
+        "reference_answer": "Employees can carried  forwrd a maximum of 10 unused annual leave days into the next calender year.",
+        "ground_truth": "Maximum 10 days"
+    },
+    {
+        "id": "Q05",
+        "category": "sick_leave",
+        "question": "How many paid sick leave days are available per year?",
+        "answer": "Employees receive 12 days of paid sick leave per calendar year.",
+        "context": "Unused annual leave can be carried forward up to a maximum of 10 days into the next calendar year.\n\n## 2. Sick Leave\nEmployees receive 12 days of paid sick leave per calendar year.\n\nFor sick leave lasting more than 2 consecutive working days, employees must provide a medical certificate.\n\nEmployees should notify their reporting manager as soon as possible when taking sick leave.\n\n## 3. Casual Leave\nEmployees receive 6 days of casual leave per calendar year.\n\n# Company Leave Policy\n\n## 1. Annual Leave\nAll full-time employees are entitled to 24 days of annual paid leave per calendar year.\n\nAnnual leave accrues at 2 days per month.\n\nEmployees must submit annual leave requests at least 5 working days before the intended leave date.\n\nApproval from the employee's reporting manager is mandatory.\n\nUnused annual leave can be carried forward up to a maximum of 10 days into the next calendar year.\n\n## 3. Casual Leave\nEmployees receive 6 days of casual leave per calendar year.\n\nCasual leave cannot be carried forward to the next calendar year.\n\nCasual leave requests should normally be submitted at least 2 working days in advance.\n\n## 4. Maternity Leave\nEligible employees are entitled to 26 weeks of maternity leave, subject to applicable laws and company eligibility requirements.\n\nEmployees should contact the HR department to initiate the maternity leave process.",
+        "sources": [
+            "leave_policy.txt"
+        ],
+        "retries": 0,
+        "elapsed_seconds": 3.227,
+        "answerable": true,
+        "reference_answer": "Employees receive 12 days of paid sick leave per calendar year.",
+        "ground_truth": "12 days per calendar year"
+    },
+    {
+        "id": "Q06",
+        "category": "sick_leave",
+        "question": "When is a medical certificate required for sick leave?",
+        "answer": "For sick leave lasting more than 2 consecutive working days, employees must provide a medical certificate.",
+        "context": "Unused annual leave can be carried forward up to a maximum of 10 days into the next calendar year.\n\n## 2. Sick Leave\nEmployees receive 12 days of paid sick leave per calendar year.\n\nFor sick leave lasting more than 2 consecutive working days, employees must provide a medical certificate.\n\nEmployees should notify their reporting manager as soon as possible when taking sick leave.\n\n## 3. Casual Leave\nEmployees receive 6 days of casual leave per calendar year.\n\n## 3. Casual Leave\nEmployees receive 6 days of casual leave per calendar year.\n\nCasual leave cannot be carried forward to the next calendar year.\n\nCasual leave requests should normally be submitted at least 2 working days in advance.\n\n## 4. Maternity Leave\nEligible employees are entitled to 26 weeks of maternity leave, subject to applicable laws and company eligibility requirements.\n\nEmployees should contact the HR department to initiate the maternity leave process.\n\n# Company Leave Policy\n\n## 1. Annual Leave\nAll full-time employees are entitled to 24 days of annual paid leave per calendar year.\n\nAnnual leave accrues at 2 days per month.\n\nEmployees must submit annual leave requests at least 5 working days before the intended leave date.\n\nApproval from the employee's reporting manager is mandatory.\n\nUnused annual leave can be carried forward up to a maximum of 10 days into the next calendar year.",
+        "sources": [
+            "leave_policy.txt"
+        ],
+        "retries": 0,
+        "elapsed_seconds": 3.24,
+        "answerable": true,
+        "reference_answer": "A medical certificate is required for sick leave lasting more than 2 consecutive working days.",
+        "ground_truth": "More than 2 consecutive working days"
+    },
+    {
+        "id": "Q07",
+        "category": "casual_leave",
+        "question": "How many casual leave days do employees receive annually?",
+        "answer": "Employees receive 6 days of casual leave per calendar year.",
+        "context": "Unused annual leave can be carried forward up to a maximum of 10 days into the next calendar year.\n\n## 2. Sick Leave\nEmployees receive 12 days of paid sick leave per calendar year.\n\nFor sick leave lasting more than 2 consecutive working days, employees must provide a medical certificate.\n\nEmployees should notify their reporting manager as soon as possible when taking sick leave.\n\n## 3. Casual Leave\nEmployees receive 6 days of casual leave per calendar year.\n\n# Company Leave Policy\n\n## 1. Annual Leave\nAll full-time employees are entitled to 24 days of annual paid leave per calendar year.\n\nAnnual leave accrues at 2 days per month.\n\nEmployees must submit annual leave requests at least 5 working days before the intended leave date.\n\nApproval from the employee's reporting manager is mandatory.\n\nUnused annual leave can be carried forward up to a maximum of 10 days into the next calendar year.\n\n## 3. Casual Leave\nEmployees receive 6 days of casual leave per calendar year.\n\nCasual leave cannot be carried forward to the next calendar year.\n\nCasual leave requests should normally be submitted at least 2 working days in advance.\n\n## 4. Maternity Leave\nEligible employees are entitled to 26 weeks of maternity leave, subject to applicable laws and company eligibility requirements.\n\nEmployees should contact the HR department to initiate the maternity leave process.",
+        "sources": [
+            "leave_policy.txt"
+        ],
+        "retries": 0,
+        "elapsed_seconds": 3.235,
+        "answerable": true,
+        "reference_answer": "Employees receive 6 days of casual leave per calendar year.",
+        "ground_truth": "6 days per calendar year"
+    },
+    {
+        "id": "Q08",
+        "category": "casual_leave",
+        "question": "Can unused casual leave be carried forward?",
+        "answer": "Unused casual leave cannot be carried forward to the next calendar year.",
+        "context": "Unused annual leave can be carried forward up to a maximum of 10 days into the next calendar year.\n\n## 2. Sick Leave\nEmployees receive 12 days of paid sick leave per calendar year.\n\nFor sick leave lasting more than 2 consecutive working days, employees must provide a medical certificate.\n\nEmployees should notify their reporting manager as soon as possible when taking sick leave.\n\n## 3. Casual Leave\nEmployees receive 6 days of casual leave per calendar year.\n\n## 3. Casual Leave\nEmployees receive 6 days of casual leave per calendar year.\n\nCasual leave cannot be carried forward to the next calendar year.\n\nCasual leave requests should normally be submitted at least 2 working days in advance.\n\n## 4. Maternity Leave\nEligible employees are entitled to 26 weeks of maternity leave, subject to applicable laws and company eligibility requirements.\n\nEmployees should contact the HR department to initiate the maternity leave process.\n\n# Company Leave Policy\n\n## 1. Annual Leave\nAll full-time employees are entitled to 24 days of annual paid leave per calendar year.\n\nAnnual leave accrues at 2 days per month.\n\nEmployees must submit annual leave requests at least 5 working days before the intended leave date.\n\nApproval from the employee's reporting manager is mandatory.\n\nUnused annual leave can be carried forward up to a maximum of 10 days into the next calendar year.",
+        "sources": [
+            "leave_policy.txt"
+        ],
+        "retries": 0,
+        "elapsed_seconds": 3.263,
+        "answerable": true,
+        "reference_answer": "No. Casual leave cannot be carried forward to the next calendar year.",
+        "ground_truth": "Casual leave cannot be carried forward"
+    },
+    {
+        "id": "Q09",
+        "category": "maternity_leave",
+        "question": "How many weeks of maternity leave are eligible employees entitled to?",
+        "answer": "Eligible employees are entitled to 26 weeks of maternity leave.",
+        "context": "## 3. Casual Leave\nEmployees receive 6 days of casual leave per calendar year.\n\nCasual leave cannot be carried forward to the next calendar year.\n\nCasual leave requests should normally be submitted at least 2 working days in advance.\n\n## 4. Maternity Leave\nEligible employees are entitled to 26 weeks of maternity leave, subject to applicable laws and company eligibility requirements.\n\nEmployees should contact the HR department to initiate the maternity leave process.\n\nEmployees should contact the HR department to initiate the maternity leave process.\n\n## 5. Paternity Leave\nEligible employees receive 10 working days of paternity leave following the birth or adoption of a child.\n\nEmployees should submit their request to the HR department.\n\n## 6. Leave Approval\nThe reporting manager is responsible for approving or rejecting annual and casual leave requests.\n\nThe HR department maintains official employee leave records.\n\n# Company Leave Policy\n\n## 1. Annual Leave\nAll full-time employees are entitled to 24 days of annual paid leave per calendar year.\n\nAnnual leave accrues at 2 days per month.\n\nEmployees must submit annual leave requests at least 5 working days before the intended leave date.\n\nApproval from the employee's reporting manager is mandatory.\n\nUnused annual leave can be carried forward up to a maximum of 10 days into the next calendar year.",
+        "sources": [
+            "leave_policy.txt"
+        ],
+        "retries": 0,
+        "elapsed_seconds": 3.225,
+        "answerable": true,
+        "reference_answer": "Eligible employees are entitled to 26 weeks of maternity leave, subject to applicable laws and company eligibility requirements.",
+        "ground_truth": "26 weeks, subject to applicable laws and eligibility requirements"
+    },
+    {
+        "id": "Q10",
+        "category": "paternity_leave",
+        "question": "How many days of paternity leave are provided?",
+        "answer": "Eligible employees receive 10 working days of paternity leave following the birth or adoption of a child.",
+        "context": "Employees should contact the HR department to initiate the maternity leave process.\n\n## 5. Paternity Leave\nEligible employees receive 10 working days of paternity leave following the birth or adoption of a child.\n\nEmployees should submit their request to the HR department.\n\n## 6. Leave Approval\nThe reporting manager is responsible for approving or rejecting annual and casual leave requests.\n\nThe HR department maintains official employee leave records.\n\n## 3. Casual Leave\nEmployees receive 6 days of casual leave per calendar year.\n\nCasual leave cannot be carried forward to the next calendar year.\n\nCasual leave requests should normally be submitted at least 2 working days in advance.\n\n## 4. Maternity Leave\nEligible employees are entitled to 26 weeks of maternity leave, subject to applicable laws and company eligibility requirements.\n\nEmployees should contact the HR department to initiate the maternity leave process.\n\n# Company Leave Policy\n\n## 1. Annual Leave\nAll full-time employees are entitled to 24 days of annual paid leave per calendar year.\n\nAnnual leave accrues at 2 days per month.\n\nEmployees must submit annual leave requests at least 5 working days before the intended leave date.\n\nApproval from the employee's reporting manager is mandatory.\n\nUnused annual leave can be carried forward up to a maximum of 10 days into the next calendar year.",
+        "sources": [
+            "leave_policy.txt"
+        ],
+        "retries": 0,
+        "elapsed_seconds": 4.229,
+        "answerable": true,
+        "reference_answer": "Eligible employees receive 10 working days of paternity leave following the birth or adoption of a child.",
+        "ground_truth": "10 working days"
+    },
+    {
+        "id": "Q11",
+        "category": "leave_approval",
+        "question": "Who approves annual and casual leave requests?",
+        "answer": "The reporting manager is responsible for approving or rejecting annual and casual leave requests.",
+        "context": "# Company Leave Policy\n\n## 1. Annual Leave\nAll full-time employees are entitled to 24 days of annual paid leave per calendar year.\n\nAnnual leave accrues at 2 days per month.\n\nEmployees must submit annual leave requests at least 5 working days before the intended leave date.\n\nApproval from the employee's reporting manager is mandatory.\n\nUnused annual leave can be carried forward up to a maximum of 10 days into the next calendar year.\n\n## 3. Casual Leave\nEmployees receive 6 days of casual leave per calendar year.\n\nCasual leave cannot be carried forward to the next calendar year.\n\nCasual leave requests should normally be submitted at least 2 working days in advance.\n\n## 4. Maternity Leave\nEligible employees are entitled to 26 weeks of maternity leave, subject to applicable laws and company eligibility requirements.\n\nEmployees should contact the HR department to initiate the maternity leave process.\n\nEmployees should contact the HR department to initiate the maternity leave process.\n\n## 5. Paternity Leave\nEligible employees receive 10 working days of paternity leave following the birth or adoption of a child.\n\nEmployees should submit their request to the HR department.\n\n## 6. Leave Approval\nThe reporting manager is responsible for approving or rejecting annual and casual leave requests.\n\nThe HR department maintains official employee leave records.",
+        "sources": [
+            "leave_policy.txt"
+        ],
+        "retries": 1,
+        "elapsed_seconds": 7.344,
+        "answerable": true,
+        "reference_answer": "The employee's reporting manager is responsible for approving or rejecting annual and casual leave requests.",
+        "ground_truth": "Reporting manager"
+    },
+    {
+        "id": "Q12",
+        "category": "leave_approval",
+        "question": "Who maintains official employee leave records?",
+        "answer": "The maintenance of official employee leave records typically falls under the responsibility of human resources (HR) departments in most organizations. These records are crucial for payroll processing, compliance with labor laws, and other administrative tasks. However, the specific department responsible for this task can vary depending on the organization's structure and policies.",
+        "context": "",
+        "sources": [],
+        "retries": 0,
+        "elapsed_seconds": 1.225,
+        "answerable": true,
+        "reference_answer": "The HR department maintains official employee leave records.",
+        "ground_truth": "HR department"
+    },
+    {
+        "id": "Q13",
+        "category": "unsupported",
+        "question": "Can employees carry forward unused sick leave?",
+        "answer": "I could not find this information in the HR policy.",
+        "context": "Unused annual leave can be carried forward up to a maximum of 10 days into the next calendar year.\n\n## 2. Sick Leave\nEmployees receive 12 days of paid sick leave per calendar year.\n\nFor sick leave lasting more than 2 consecutive working days, employees must provide a medical certificate.\n\nEmployees should notify their reporting manager as soon as possible when taking sick leave.\n\n## 3. Casual Leave\nEmployees receive 6 days of casual leave per calendar year.\n\n# Company Leave Policy\n\n## 1. Annual Leave\nAll full-time employees are entitled to 24 days of annual paid leave per calendar year.\n\nAnnual leave accrues at 2 days per month.\n\nEmployees must submit annual leave requests at least 5 working days before the intended leave date.\n\nApproval from the employee's reporting manager is mandatory.\n\nUnused annual leave can be carried forward up to a maximum of 10 days into the next calendar year.\n\n## 3. Casual Leave\nEmployees receive 6 days of casual leave per calendar year.\n\nCasual leave cannot be carried forward to the next calendar year.\n\nCasual leave requests should normally be submitted at least 2 working days in advance.\n\n## 4. Maternity Leave\nEligible employees are entitled to 26 weeks of maternity leave, subject to applicable laws and company eligibility requirements.\n\nEmployees should contact the HR department to initiate the maternity leave process.",
+        "sources": [
+            "leave_policy.txt"
+        ],
+        "retries": 0,
+        "elapsed_seconds": 3.305,
+        "answerable": false,
+        "reference_answer": "The provided HR policy does not specify whether unused sick leave can be carried forward.",
+        "ground_truth": "No carry-forward information is specified"
+    },
+    {
+        "id": "Q14",
+        "category": "unsupported",
+        "question": "How many paid vacation days do part-time employees receive?",
+        "answer": "I could not find this information in the HR policy.",
+        "context": "# Company Leave Policy\n\n## 1. Annual Leave\nAll full-time employees are entitled to 24 days of annual paid leave per calendar year.\n\nAnnual leave accrues at 2 days per month.\n\nEmployees must submit annual leave requests at least 5 working days before the intended leave date.\n\nApproval from the employee's reporting manager is mandatory.\n\nUnused annual leave can be carried forward up to a maximum of 10 days into the next calendar year.\n\nUnused annual leave can be carried forward up to a maximum of 10 days into the next calendar year.\n\n## 2. Sick Leave\nEmployees receive 12 days of paid sick leave per calendar year.\n\nFor sick leave lasting more than 2 consecutive working days, employees must provide a medical certificate.\n\nEmployees should notify their reporting manager as soon as possible when taking sick leave.\n\n## 3. Casual Leave\nEmployees receive 6 days of casual leave per calendar year.\n\n## 3. Casual Leave\nEmployees receive 6 days of casual leave per calendar year.\n\nCasual leave cannot be carried forward to the next calendar year.\n\nCasual leave requests should normally be submitted at least 2 working days in advance.\n\n## 4. Maternity Leave\nEligible employees are entitled to 26 weeks of maternity leave, subject to applicable laws and company eligibility requirements.\n\nEmployees should contact the HR department to initiate the maternity leave process.",
+        "sources": [
+            "leave_policy.txt"
+        ],
+        "retries": 0,
+        "elapsed_seconds": 4.028,
+        "answerable": false,
+        "reference_answer": "The provided policy specifies annual leave entitlement for full-time employees only. It does not specify part-time employee entitlement.",
+        "ground_truth": "Part-time entitlement is not specified"
+    },
+    {
+        "id": "Q15",
+        "category": "leave_approval",
+        "question": "What should happen if an employee's reported leave balance differs from official HR records?",
+        "answer": "If an employee's reported leave balance differs from the official HR records, the HR department must investigate before making corrections.",
+        "context": "The HR department maintains official employee leave records.\n\nFor discrepancies between an employee's reported leave balance and the official HR records, the HR department must investigate before making corrections.\n\nEmployees should contact the HR department to initiate the maternity leave process.\n\n## 5. Paternity Leave\nEligible employees receive 10 working days of paternity leave following the birth or adoption of a child.\n\nEmployees should submit their request to the HR department.\n\n## 6. Leave Approval\nThe reporting manager is responsible for approving or rejecting annual and casual leave requests.\n\nThe HR department maintains official employee leave records.\n\nUnused annual leave can be carried forward up to a maximum of 10 days into the next calendar year.\n\n## 2. Sick Leave\nEmployees receive 12 days of paid sick leave per calendar year.\n\nFor sick leave lasting more than 2 consecutive working days, employees must provide a medical certificate.\n\nEmployees should notify their reporting manager as soon as possible when taking sick leave.\n\n## 3. Casual Leave\nEmployees receive 6 days of casual leave per calendar year.",
+        "sources": [
+            "leave_policy.txt"
+        ],
+        "retries": 0,
+        "elapsed_seconds": 4.263,
+        "answerable": true,
+        "reference_answer": "The HR department must investigate the discrepancy before making any corrections.",
+        "ground_truth": "HR must investigate before correcting records"
+    }
+]

@@ -1,0 +1,4 @@
+﻿version,quality_percentage,correctness,relevance,completeness,faithfulness,overall_score,successful,failed,low_quality_answers,average_latency_seconds,total_retries,missing_retrieval_sources
+baseline,74.34,3.533,4.067,3.467,3.8,3.717,15,0,6,18.542,15,1
+improved,94.0,4.533,4.867,4.6,4.8,4.7,15,0,1,5.243,1,1
+final,94.34,4.6,4.867,4.6,4.8,4.717,15,0,1,7.595,1,0

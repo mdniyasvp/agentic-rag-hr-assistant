@@ -47,11 +47,27 @@ def test_retrieve_documents(monkeypatch):
     assert result["documents"][0].metadata["source"] == "leave_policy.txt"
 
 
+
 def test_evaluate_documents_relevant(monkeypatch):
-    monkeypatch.setattr(nodes, "llm", FakeLLM("YES"))
+
+    class FakeRelevanceGrader:
+        def invoke(self, messages):
+            return nodes.RelevanceDecision(
+                is_relevant=True,
+                reason="Context contains the annual leave entitlement.",
+            )
+
+    monkeypatch.setattr(
+        nodes,
+        "relevance_grader",
+        FakeRelevanceGrader(),
+    )
 
     state = {
-        "question": "How many annual leave days do employees receive?",
+        "original_question": (
+            "How many annual leave days do employees receive?"
+        ),
+        "question": "Annual leave entitlement",
         "documents": [
             Document(
                 page_content="Employees receive 24 annual leave days.",
@@ -59,17 +75,44 @@ def test_evaluate_documents_relevant(monkeypatch):
             )
         ],
     }
+    monkeypatch.setattr(
+        nodes,
+        "lexical_relevance",
+        lambda question, documents: {
+            "is_relevant": False,
+            "score": 0.0,
+            "matched_terms": [],
+            "source": None,
+        },
+    )
 
     result = nodes.evaluate_documents(state)
 
     assert result["is_relevant"] is True
 
 
+
+
 def test_evaluate_documents_not_relevant(monkeypatch):
-    monkeypatch.setattr(nodes, "llm", FakeLLM("NO"))
+
+    class FakeRelevanceGrader:
+        def invoke(self, messages):
+            return nodes.RelevanceDecision(
+                is_relevant=False,
+                reason="Context does not discuss stock options.",
+            )
+
+    monkeypatch.setattr(
+        nodes,
+        "relevance_grader",
+        FakeRelevanceGrader(),
+    )
 
     state = {
-        "question": "What is the employee stock options policy?",
+        "original_question": (
+            "What is the employee stock options policy?"
+        ),
+        "question": "Employee stock options",
         "documents": [
             Document(
                 page_content="Employees receive 24 annual leave days.",
@@ -77,10 +120,21 @@ def test_evaluate_documents_not_relevant(monkeypatch):
             )
         ],
     }
+    monkeypatch.setattr(
+        nodes,
+        "lexical_relevance",
+        lambda question, documents: {
+            "is_relevant": False,
+            "score": 0.0,
+            "matched_terms": [],
+            "source": None,
+        },
+    )
 
     result = nodes.evaluate_documents(state)
 
     assert result["is_relevant"] is False
+
 
 
 def test_rewrite_query(monkeypatch):
@@ -169,3 +223,153 @@ def test_analyze_query_skips_retrieval(monkeypatch):
 
     # Assert
     assert result["requires_retrieval"] is False
+
+
+def test_evaluate_documents_empty_context(monkeypatch):
+
+    class UnexpectedGrader:
+        def invoke(self, messages):
+            raise AssertionError(
+                "LLM should not be called for empty documents"
+            )
+
+    monkeypatch.setattr(
+        nodes,
+        "relevance_grader",
+        UnexpectedGrader(),
+    )
+
+    state = {
+        "original_question": "What is the sick leave policy?",
+        "question": "Sick leave policy",
+        "documents": [],
+    }
+
+    result = nodes.evaluate_documents(state)
+
+    assert result["is_relevant"] is False
+
+
+def test_evaluate_documents_uses_original_question(monkeypatch):
+
+    original_question = (
+        "When is a medical certificate required for sick leave?"
+    )
+
+    rewritten_question = "Medical certificate policy"
+
+    class FakeRelevanceGrader:
+        def invoke(self, messages):
+
+            prompt = "\n".join(
+                message.content
+                for message in messages
+            )
+
+            assert original_question in prompt
+            assert rewritten_question not in prompt
+
+            return nodes.RelevanceDecision(
+                is_relevant=True,
+                reason="Context contains medical certificate rules.",
+            )
+
+    monkeypatch.setattr(
+        nodes,
+        "relevance_grader",
+        FakeRelevanceGrader(),
+    )
+
+    state = {
+        "original_question": original_question,
+        "question": rewritten_question,
+        "documents": [
+            Document(
+                page_content=(
+                    "A medical certificate is required for sick "
+                    "leave lasting more than 2 consecutive working days."
+                ),
+                metadata={"source": "leave_policy.txt"},
+            )
+        ],
+    }
+    monkeypatch.setattr(
+        nodes,
+        "lexical_relevance",
+        lambda question, documents: {
+            "is_relevant": False,
+            "score": 0.0,
+            "matched_terms": [],
+            "source": None,
+        },
+    )
+
+    result = nodes.evaluate_documents(state)
+
+    assert result["is_relevant"] is True
+
+
+def test_analyze_query_hr_fast_path(monkeypatch):
+
+    class UnexpectedLLM:
+        def invoke(self, messages):
+            raise AssertionError(
+                "LLM should not be called for "
+                "an explicit HR-domain match"
+            )
+
+    monkeypatch.setattr(
+        nodes,
+        "llm",
+        UnexpectedLLM(),
+    )
+
+    state = {
+        "question": "Where are employee leave records stored?"
+    }
+
+    result = nodes.analyze_query(state)
+
+    assert result["requires_retrieval"] is True
+
+
+def test_evaluate_documents_lexical_fast_path(monkeypatch):
+
+    class UnexpectedGrader:
+
+        def invoke(self, messages):
+
+            raise AssertionError(
+                "LLM grader must not be called "
+                "when lexical relevance is strong"
+            )
+
+    monkeypatch.setattr(
+        nodes,
+        "relevance_grader",
+        UnexpectedGrader(),
+    )
+
+    state = {
+        "original_question": (
+            "What is the travel reimbursement limit?"
+        ),
+        "question": (
+            "What is the travel reimbursement limit?"
+        ),
+        "documents": [
+            Document(
+                page_content=(
+                    "The travel reimbursement limit "
+                    "is 5000 rupees per month."
+                ),
+                metadata={
+                    "source": "travel_policy.txt"
+                },
+            )
+        ],
+    }
+
+    result = nodes.evaluate_documents(state)
+
+    assert result["is_relevant"] is True

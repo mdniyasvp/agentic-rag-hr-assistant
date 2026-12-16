@@ -1,0 +1,56 @@
+{
+    "baseline_quality": 74.34,
+    "improved_quality": 94.0,
+    "quality_improvement_pp": 19.66,
+    "relative_quality_improvement_percent": 26.45,
+    "improved_questions": 6,
+    "unchanged_questions": 9,
+    "regressed_questions": 0,
+    "baseline_generation": {
+        "total_questions": 15,
+        "successful": 15,
+        "failed": 0,
+        "average_latency_seconds": 18.542,
+        "total_retries": 15,
+        "missing_retrieval_sources": [
+            "Q12"
+        ]
+    },
+    "improved_generation": {
+        "total_questions": 15,
+        "successful": 15,
+        "failed": 0,
+        "average_latency_seconds": 5.243,
+        "total_retries": 1,
+        "missing_retrieval_sources": [
+            "Q12"
+        ]
+    },
+    "metric_comparison": {
+        "correctness": {
+            "baseline": 3.533,
+            "improved": 4.533,
+            "delta": 1.0
+        },
+        "relevance": {
+            "baseline": 4.067,
+            "improved": 4.867,
+            "delta": 0.8
+        },
+        "completeness": {
+            "baseline": 3.467,
+            "improved": 4.6,
+            "delta": 1.133
+        },
+        "faithfulness": {
+            "baseline": 3.8,
+            "improved": 4.8,
+            "delta": 1.0
+        },
+        "overall_score": {
+            "baseline": 3.717,
+            "improved": 4.7,
+            "delta": 0.983
+        }
+    }
+}
