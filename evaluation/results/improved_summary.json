@@ -1,0 +1,15 @@
+{
+    "total_questions": 15,
+    "successful": 15,
+    "failed": 0,
+    "average_correctness": 4.533,
+    "average_relevance": 4.867,
+    "average_completeness": 4.6,
+    "average_faithfulness": 4.8,
+    "overall_score": 4.7,
+    "quality_percentage": 94.0,
+    "average_judge_latency_seconds": 2.783,
+    "low_quality_answers": 1,
+    "version": "improved",
+    "total_evaluation_seconds": 41.77
+}

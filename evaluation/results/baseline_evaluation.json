@@ -1,0 +1,300 @@
+[
+    {
+        "id": "Q01",
+        "category": "annual_leave",
+        "question": "How many annual paid leave days do full-time employees recieve per year?",
+        "answer": "All full-time employees are entitled to 24 days of annual paid leave per calendar year.",
+        "reference_answer": "Full-time employees recieve 24 days of annual paid leave per calender year.",
+        "answerable": true,
+        "sources": [
+            "leave_policy.txt"
+        ],
+        "retries": 0,
+        "correctness": 4,
+        "relevance": 5,
+        "completeness": 3,
+        "faithfulness": 5,
+        "explanation": "Correctness: The candidate answer is mostly correct, but the reference answer has a minor typo (calender instead of calendar). Relevance: The candidate answer directly addresses the question. Completeness: The candidate answer provides the correct number of annual paid leave days, but it's not clear if it's the only information requested. Faithfulness: The candidate answer's claim is supported by the retrieved context.",
+        "overall_score": 4.25,
+        "judge_latency_seconds": 4.99,
+        "status": "success"
+    },
+    {
+        "id": "Q02",
+        "category": "annual_leave",
+        "question": "How quickly does annual leave accure?",
+        "answer": "Annual leave accrues at a rate of 2 days per month.",
+        "reference_answer": "Annual leave accures at 2 days per month.",
+        "answerable": true,
+        "sources": [
+            "leave_policy.txt"
+        ],
+        "retries": 1,
+        "correctness": 5,
+        "relevance": 5,
+        "completeness": 5,
+        "faithfulness": 5,
+        "explanation": "The candidate answer accurately states that annual leave accrues at 2 days per month, which is a correct fact. The answer is relevant to the question, and the candidate provides the requested information. The answer is also complete, as it does not omit any information. Furthermore, the candidate's claim is supported by the retrieved context, which confirms the accrual rate of annual leave.",
+        "overall_score": 5,
+        "judge_latency_seconds": 2.636,
+        "status": "success"
+    },
+    {
+        "id": "Q03",
+        "category": "annual_leave",
+        "question": "How many working days in advance must employees request annual leave?",
+        "answer": "Employees must request annual leave at least 5 working days in advance.",
+        "reference_answer": "Employees must submit annual leave requests at least 5 working days before the intented leave date.",
+        "answerable": true,
+        "sources": [
+            "leave_policy.txt"
+        ],
+        "retries": 1,
+        "correctness": 4,
+        "relevance": 5,
+        "completeness": 4,
+        "faithfulness": 5,
+        "explanation": "Correctness: The candidate answer is close to the ground truth, but the phrase 'atleast' is not present in the retrieved context. Relevance: The candidate answer directly addresses the question. Completeness: The candidate answer provides the requested number of working days in advance, but misses the phrase 'before the intended leave date'. Faithfulness: The candidate answer's claim is supported by the retrieved context.",
+        "overall_score": 4.5,
+        "judge_latency_seconds": 2.586,
+        "status": "success"
+    },
+    {
+        "id": "Q04",
+        "category": "annual_leave",
+        "question": "how many unused annual leave days can be carried forward?",
+        "answer": "A maximum of 10 days of unused annual leave can be carried forward into the next calendar year.",
+        "reference_answer": "Employees can carried  forwrd a maximum of 10 unused annual leave days into the next calender year.",
+        "answerable": true,
+        "sources": [
+            "leave_policy.txt"
+        ],
+        "retries": 0,
+        "correctness": 4,
+        "relevance": 5,
+        "completeness": 5,
+        "faithfulness": 5,
+        "explanation": "Correctness: The candidate answer is mostly correct, but the phrase 'carried forward' is misspelled as 'carried forwrd'. Relevance: The candidate answer directly addresses the question. Completeness: The candidate answer provides the exact number of unused annual leave days that can be carried forward. Faithfulness: The candidate answer's claim is supported by the retrieved context.",
+        "overall_score": 4.75,
+        "judge_latency_seconds": 2.542,
+        "status": "success"
+    },
+    {
+        "id": "Q05",
+        "category": "sick_leave",
+        "question": "How many paid sick leave days are available per year?",
+        "answer": "I could not find sufficiently relevant information in the HR policy documents to answer your question. Please contact HR for clarification.",
+        "reference_answer": "Employees receive 12 days of paid sick leave per calendar year.",
+        "answerable": true,
+        "sources": [
+            "leave_policy.txt"
+        ],
+        "retries": 2,
+        "correctness": 2,
+        "relevance": 1,
+        "completeness": 1,
+        "faithfulness": 1,
+        "explanation": "The candidate answer is incomplete as it does not provide the requested fact about paid sick leave days. The answer is relevant to the question but does not address the specific fact asked. The candidate's claim is not supported by the retrieved context, as the retrieved context explicitly states that employees receive 12 days of paid sick leave per calendar year.",
+        "overall_score": 1.25,
+        "judge_latency_seconds": 2.337,
+        "status": "success"
+    },
+    {
+        "id": "Q06",
+        "category": "sick_leave",
+        "question": "When is a medical certificate required for sick leave?",
+        "answer": "I could not find sufficiently relevant information in the HR policy documents to answer your question. Please contact HR for clarification.",
+        "reference_answer": "A medical certificate is required for sick leave lasting more than 2 consecutive working days.",
+        "answerable": true,
+        "sources": [
+            "leave_policy.txt"
+        ],
+        "retries": 2,
+        "correctness": 2,
+        "relevance": 1,
+        "completeness": 1,
+        "faithfulness": 1,
+        "explanation": "The candidate answer is incomplete as it does not provide the specific duration of sick leave for which a medical certificate is required. The correct duration is more than 2 consecutive working days. The answer is relevant to the question but does not fully address it.",
+        "overall_score": 1.25,
+        "judge_latency_seconds": 1.988,
+        "status": "success"
+    },
+    {
+        "id": "Q07",
+        "category": "casual_leave",
+        "question": "How many casual leave days do employees receive annually?",
+        "answer": "Employees receive 6 days of casual leave per calendar year.",
+        "reference_answer": "Employees receive 6 days of casual leave per calendar year.",
+        "answerable": true,
+        "sources": [
+            "leave_policy.txt"
+        ],
+        "retries": 0,
+        "correctness": 5,
+        "relevance": 5,
+        "completeness": 5,
+        "faithfulness": 5,
+        "explanation": "The candidate answer fully satisfies all criteria. The answer provides the correct number of casual leave days (6) and is relevant to the question. The answer is also complete, as it does not provide any additional information not requested by the question. Furthermore, the candidate answer's claims are faithful to the retrieved context, as it matches the reference answer and ground truth exactly.",
+        "overall_score": 5,
+        "judge_latency_seconds": 2.431,
+        "status": "success"
+    },
+    {
+        "id": "Q08",
+        "category": "casual_leave",
+        "question": "Can unused casual leave be carried forward?",
+        "answer": "I could not find sufficiently relevant information in the HR policy documents to answer your question. Please contact HR for clarification.",
+        "reference_answer": "No. Casual leave cannot be carried forward to the next calendar year.",
+        "answerable": true,
+        "sources": [
+            "leave_policy.txt"
+        ],
+        "retries": 2,
+        "correctness": 2,
+        "relevance": 5,
+        "completeness": 1,
+        "faithfulness": 2,
+        "explanation": "The candidate answer is relevant to the question, but it does not provide a correct answer. The candidate claims that they could not find sufficient information, which is not the case as the retrieved context clearly states that casual leave cannot be carried forward. The candidate's answer is incomplete as it does not provide a direct answer to the question. The candidate's claim is partially supported by the retrieved context, but it is not entirely accurate.",
+        "overall_score": 2.5,
+        "judge_latency_seconds": 2.64,
+        "status": "success"
+    },
+    {
+        "id": "Q09",
+        "category": "maternity_leave",
+        "question": "How many weeks of maternity leave are eligible employees entitled to?",
+        "answer": "Eligible employees are entitled to 26 weeks of maternity leave.",
+        "reference_answer": "Eligible employees are entitled to 26 weeks of maternity leave, subject to applicable laws and company eligibility requirements.",
+        "answerable": true,
+        "sources": [
+            "leave_policy.txt"
+        ],
+        "retries": 0,
+        "correctness": 5,
+        "relevance": 5,
+        "completeness": 5,
+        "faithfulness": 5,
+        "explanation": "The candidate answer fully satisfies all criteria. The answer provides the correct number of weeks of maternity leave (26 weeks), is relevant to the question, provides all requested information, and is faithful to the retrieved context.",
+        "overall_score": 5,
+        "judge_latency_seconds": 1.897,
+        "status": "success"
+    },
+    {
+        "id": "Q10",
+        "category": "paternity_leave",
+        "question": "How many days of paternity leave are provided?",
+        "answer": "I could not find sufficiently relevant information in the HR policy documents to answer your question. Please contact HR for clarification.",
+        "reference_answer": "Eligible employees receive 10 working days of paternity leave following the birth or adoption of a child.",
+        "answerable": true,
+        "sources": [
+            "leave_policy.txt"
+        ],
+        "retries": 2,
+        "correctness": 2,
+        "relevance": 1,
+        "completeness": 1,
+        "faithfulness": 1,
+        "explanation": "The candidate answer is partially correct in stating that the company provides paternity leave, but it is incorrect in stating that the candidate could not find relevant information. The correct answer is that eligible employees receive 10 working days of paternity leave. The candidate's answer is relevant to the question, but it does not provide the correct number of days. The candidate's answer is also incomplete, as it does not provide the correct information. The candidate's answer is not faithful to the retrieved context, as it does not mention the correct number of days. The candidate's answer is also not faithful to the retrieved context, as it does not mention the correct process for requesting paternity leave.",
+        "overall_score": 1.25,
+        "judge_latency_seconds": 3.615,
+        "status": "success"
+    },
+    {
+        "id": "Q11",
+        "category": "leave_approval",
+        "question": "Who approves annual and casual leave requests?",
+        "answer": "Approval from the employee's reporting manager is mandatory for annual leave requests. For casual leave, the approval process is not specified in the given context.",
+        "reference_answer": "The employee's reporting manager is responsible for approving or rejecting annual and casual leave requests.",
+        "answerable": true,
+        "sources": [
+            "leave_policy.txt"
+        ],
+        "retries": 0,
+        "correctness": 4,
+        "relevance": 5,
+        "completeness": 4,
+        "faithfulness": 5,
+        "explanation": "Correctness: The candidate answer is mostly correct, but it incorrectly states that the approval process for casual leave is not specified. Faithfulness: The candidate answer is faithful to the retrieved context, as it correctly states that approval from the reporting manager is mandatory for annual leave requests. Relevance and completeness: The candidate answer fully addresses the question and provides the requested information.",
+        "overall_score": 4.5,
+        "judge_latency_seconds": 2.441,
+        "status": "success"
+    },
+    {
+        "id": "Q12",
+        "category": "leave_approval",
+        "question": "Who maintains official employee leave records?",
+        "answer": "The maintenance of official employee leave records typically falls under the responsibility of human resources (HR) departments in most organizations. These records are crucial for payroll processing, compliance with labor laws, and other administrative tasks. However, the specific department responsible for this task can vary depending on the organization's structure and policies.",
+        "reference_answer": "The HR department maintains official employee leave records.",
+        "answerable": true,
+        "sources": [],
+        "retries": 0,
+        "correctness": 5,
+        "relevance": 5,
+        "completeness": 5,
+        "faithfulness": 5,
+        "explanation": "The candidate answer fully and accurately addresses the question, providing the correct department responsible for maintaining official employee leave records. The answer is relevant, complete, and faithful to the retrieved context.",
+        "overall_score": 5,
+        "judge_latency_seconds": 1.643,
+        "status": "success"
+    },
+    {
+        "id": "Q13",
+        "category": "unsupported",
+        "question": "Can employees carry forward unused sick leave?",
+        "answer": "I could not find this information in the HR policy.",
+        "reference_answer": "The provided HR policy does not specify whether unused sick leave can be carried forward.",
+        "answerable": false,
+        "sources": [
+            "leave_policy.txt"
+        ],
+        "retries": 1,
+        "correctness": 2,
+        "relevance": 3,
+        "completeness": 2,
+        "faithfulness": 2,
+        "explanation": "The candidate answer is partially correct, but does not fully address the question. The answer is relevant to the question, but it does not provide a clear answer. The candidate answer is faithful to the retrieved context, but it does not provide enough information to answer the question. The answer is missing the ground truth information, which is that no carry-forward information is specified for sick leave.",
+        "overall_score": 2.25,
+        "judge_latency_seconds": 2.405,
+        "status": "success"
+    },
+    {
+        "id": "Q14",
+        "category": "unsupported",
+        "question": "How many paid vacation days do part-time employees receive?",
+        "answer": "I could not find sufficiently relevant information in the HR policy documents to answer your question. Please contact HR for clarification.",
+        "reference_answer": "The provided policy specifies annual leave entitlement for full-time employees only. It does not specify part-time employee entitlement.",
+        "answerable": false,
+        "sources": [
+            "leave_policy.txt"
+        ],
+        "retries": 2,
+        "correctness": 5,
+        "relevance": 5,
+        "completeness": 5,
+        "faithfulness": 5,
+        "explanation": "The candidate answer is correct, relevant, complete, and faithful to the retrieved context. The candidate explicitly states that they could not find sufficient information to answer the question, which is in line with the ground truth. The answer is also in line with the retrieved context, which does not specify part-time employee entitlement.",
+        "overall_score": 5,
+        "judge_latency_seconds": 2.246,
+        "status": "success"
+    },
+    {
+        "id": "Q15",
+        "category": "leave_approval",
+        "question": "What should happen if an employee's reported leave balance differs from official HR records?",
+        "answer": "I could not find sufficiently relevant information in the HR policy documents to answer your question. Please contact HR for clarification.",
+        "reference_answer": "The HR department must investigate the discrepancy before making any corrections.",
+        "answerable": true,
+        "sources": [
+            "leave_policy.txt"
+        ],
+        "retries": 2,
+        "correctness": 2,
+        "relevance": 5,
+        "completeness": 5,
+        "faithfulness": 5,
+        "explanation": "Correctness: The candidate answer does not provide the correct procedure for handling discrepancies in leave balances. Faithfulness: The candidate answer is faithful to the retrieved context, as it mentions the HR department's responsibility to investigate discrepancies. Relevance: The candidate answer addresses the question directly. Completeness: The candidate answer provides the correct procedure for the HR department to follow, which is to investigate the discrepancy before making corrections. However, it does not provide the employee's responsibility in such a situation.",
+        "overall_score": 4.25,
+        "judge_latency_seconds": 2.871,
+        "status": "success"
+    }
+]

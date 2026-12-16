@@ -1,0 +1,62 @@
+{
+    "versions": [
+        {
+            "version": "baseline",
+            "quality_percentage": 74.34,
+            "correctness": 3.533,
+            "relevance": 4.067,
+            "completeness": 3.467,
+            "faithfulness": 3.8,
+            "overall_score": 3.717,
+            "successful": 15,
+            "failed": 0,
+            "low_quality_answers": 6,
+            "average_latency_seconds": 18.542,
+            "total_retries": 15,
+            "missing_retrieval_sources": 1
+        },
+        {
+            "version": "improved",
+            "quality_percentage": 94.0,
+            "correctness": 4.533,
+            "relevance": 4.867,
+            "completeness": 4.6,
+            "faithfulness": 4.8,
+            "overall_score": 4.7,
+            "successful": 15,
+            "failed": 0,
+            "low_quality_answers": 1,
+            "average_latency_seconds": 5.243,
+            "total_retries": 1,
+            "missing_retrieval_sources": 1
+        },
+        {
+            "version": "final",
+            "quality_percentage": 94.34,
+            "correctness": 4.6,
+            "relevance": 4.867,
+            "completeness": 4.6,
+            "faithfulness": 4.8,
+            "overall_score": 4.717,
+            "successful": 15,
+            "failed": 0,
+            "low_quality_answers": 1,
+            "average_latency_seconds": 7.595,
+            "total_retries": 1,
+            "missing_retrieval_sources": 0
+        }
+    ],
+    "baseline_to_final": {
+        "quality_improvement_pp": 20.0,
+        "relative_quality_improvement_percent": 26.9,
+        "retry_reduction_percent": 93.33,
+        "improved_questions": 7,
+        "unchanged_questions": 8,
+        "regressed_questions": 0
+    },
+    "improved_to_final": {
+        "improved_questions": 1,
+        "unchanged_questions": 14,
+        "regressed_questions": 0
+    }
+}
